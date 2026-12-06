@@ -13,6 +13,7 @@ A menu-driven Python capstone application to log weekly study sessions, analyze 
 ```bash
 pip install -r requirements.txt
 python tracker.py
+```
 
 ## 3. Sample CSV
 study_log.csv contains 11 sample sessions across Python, Math, and AI_ML spanning days 1 through 7.
